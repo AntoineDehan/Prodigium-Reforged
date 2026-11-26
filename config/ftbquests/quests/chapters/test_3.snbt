@@ -1786,8 +1786,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 13.125d
-			y: -4.375d
+			x: 14.5d
+			y: -4.25d
 		}
 		{
 			dependencies: ["2AA533E3047745A0"]
@@ -1829,8 +1829,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 16.875d
-			y: -6.25d
+			x: 21.25d
+			y: -4.375d
 		}
 		{
 			dependencies: ["1A1D4191D9A098E9"]
@@ -2021,14 +2021,37 @@
 		}
 		{
 			dependencies: ["281435B11C0F1243"]
-			description: ["Located in a &2Ice Spider Den&r, destroy the Ice Spider Egg to summon it."]
+			description: ["Located in a &2Ice Spider Den&r, destroy an Ice Spider Egg to summon it."]
+			icon: "irons_spellbooks:icy_fang"
 			id: "6F87B289945C75E0"
 			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7619898FF15B62E0"
+					table_id: 7449522933339281626L
+					type: "loot"
+				}
+				{
+					auto: "no_toast"
+					id: "58BBD45FD87BD0A2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1771C7E28CF25688"
+					table_id: 9057004262298788782L
+					type: "loot"
+				}
+			]
 			shape: "octagon"
 			size: 1.25d
 			tasks: [{
 				entity: "irons_spellbooks:ice_spider"
+				icon: "irons_spellbooks:icy_fang"
 				id: "0CD6E20E4AFC9FDE"
+				title: "Kill the &3Ice Spider&r"
 				type: "kill"
 				value: 1L
 			}]
@@ -2037,20 +2060,51 @@
 		}
 		{
 			dependencies: ["6D61611F129254CB"]
+			description: ["Enter the &2Labyrinth&r structure, to be able to enter you will need to defeat &4THE GATE&r beforehand."]
 			id: "2AA533E3047745A0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4FD5E7B29321DFDC"
+					table_id: 7449522933339281626L
+					type: "loot"
+				}
+				{
+					auto: "no_toast"
+					id: "219171B50658ED4B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
 			shape: "octagon"
 			size: 2.0d
 			tasks: [{
+				icon: "dungeonnowloading:labyrinth_trophy"
 				id: "186856EF2156011B"
 				structure: "dungeonnowloading:labyrinth"
 				type: "structure"
 			}]
-			x: 18.0d
-			y: -5.0d
+			title: "Find and enter the Labyrinth"
+			x: 20.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["53EAB8D1FE264583"]
 			id: "6D61611F129254CB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3B65D289C4AE4EE4"
+					table_id: 7449522933339281626L
+					type: "loot"
+				}
+				{
+					auto: "no_toast"
+					id: "5059D20DD6387891"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
 			shape: "octagon"
 			size: 2.0d
 			tasks: [{
@@ -2058,20 +2112,38 @@
 				title: "NEED A CUSTOM GATE TO BE DONE TO UNLOCK DUNGEON"
 				type: "custom"
 			}]
-			x: 15.0d
-			y: -4.0d
+			x: 16.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["2AA533E3047745A0"]
+			description: ["Summoned in the &2Labyrinth&r by using a &9Skull of Chaos&r."]
 			id: "697176B4AB2A84FA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "75CB0A87986580A3"
+					table_id: 7449522933339281626L
+					type: "loot"
+				}
+				{
+					auto: "no_toast"
+					id: "039F10F373BFDD89"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
 				entity: "dungeonnowloading:chaos_spawner"
+				icon: "dungeonnowloading:skull_of_chaos"
 				id: "258AD7FCBD8EB6F8"
+				title: "Defeat the &3Chaos Spawner&r"
 				type: "kill"
 				value: 1L
 			}]
+			title: "Defeat the &3Chaos Spawner&r"
 			x: 23.0d
 			y: -1.0d
 		}

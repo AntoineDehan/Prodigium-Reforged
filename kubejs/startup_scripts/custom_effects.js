@@ -1554,4 +1554,16 @@ StartupEvents.registry("mob_effect", (event) => {
       -0.2,
       "multiply_total"
     );
+
+  // Open Wound
+  event
+    .create("open_wound")
+    .color(0xffcf3f)
+    .beneficial()
+    .modifyAttribute(
+      "puffish_attributes:player.healing",
+      "36d9f52d-71f9-4e4f-b808-251b185a2c36",
+      -0.35,
+      "multiply_total"
+    );
 });

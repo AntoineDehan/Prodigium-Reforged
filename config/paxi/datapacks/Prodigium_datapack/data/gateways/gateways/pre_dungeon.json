@@ -1,0 +1,276 @@
+{
+  "size": "large",
+  "color": "#4d776f",
+  "allow_discarding": true,
+  "leash_range": 70,
+  "waves": [
+    {
+      "entities": [
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "legendarycreatures:peacock_spider"
+        },
+        {
+          "entity": "legendarycreatures:peacock_spider"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "prodigiumreforged:gates/defender_tieri",
+          "rolls": 10,
+          "desc": "Coins rewards"
+        }
+      ],
+      "max_wave_time": 900,
+      "setup_time": 150
+    },
+    {
+      "entities": [
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "legendarycreatures:peacock_spider"
+        },
+        {
+          "entity": "legendarycreatures:peacock_spider"
+        },
+        {
+          "entity": "ydtwo:excavator"
+        },
+        {
+          "entity": "ydtwo:excavator"
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.33
+        },
+        {
+          "attribute": "generic.armor",
+          "operation": "ADDiTiON",
+          "value": 2.5
+        },
+        {
+          "attribute": "generic.attack_damage",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.33
+        },
+        {
+          "attribute": "generic.knockback_resistance",
+          "operation": "ADDiTiON",
+          "value": 0.05
+        },
+        {
+          "attribute": "generic.movement_speed",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "prodigiumreforged:gates/defender_tieri",
+          "rolls": 30,
+          "desc": "Coins rewards"
+        }
+      ],
+      "max_wave_time": 1250,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "terra_entity:big_helmet_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_helmet_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_helmet_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_helmet_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_anger_bones"
+        },
+        {
+          "entity": "legendarycreatures:peacock_spider"
+        },
+        {
+          "entity": "legendarycreatures:peacock_spider"
+        },
+        {
+          "entity": "ydtwo:excavator"
+        },
+        {
+          "entity": "ydtwo:excavator"
+        },
+        {
+          "entity": "born_in_chaos_v1:bonescaller"
+        },
+        {
+          "entity": "born_in_chaos_v1:bonescaller"
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.4
+        },
+        {
+          "attribute": "generic.armor",
+          "operation": "ADDiTiON",
+          "value": 3
+        },
+        {
+          "attribute": "generic.attack_damage",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.4
+        },
+        {
+          "attribute": "generic.knockback_resistance",
+          "operation": "ADDiTiON",
+          "value": 0.1
+        },
+        {
+          "attribute": "generic.movement_speed",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "prodigiumreforged:gates/defender_tieri",
+          "rolls": 40,
+          "desc": "Coins rewards"
+        }
+      ],
+      "max_wave_time": 1350,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "terra_entity:big_helmet_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_helmet_anger_bones"
+        },
+        {
+          "entity": "terra_entity:big_helmet_anger_bones"
+        },
+        {
+          "entity": "undead_unleashed:dreadknight"
+        },
+        {
+          "entity": "luminous_beasts:bogged_bone_stalker"
+        }
+      ],
+      "modifiers": [
+        {
+          "attribute": "generic.max_health",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.4
+        },
+        {
+          "attribute": "generic.armor",
+          "operation": "ADDiTiON",
+          "value": 4
+        },
+        {
+          "attribute": "generic.attack_damage",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.3
+        },
+        {
+          "attribute": "generic.knockback_resistance",
+          "operation": "ADDiTiON",
+          "value": 0.15
+        },
+        {
+          "attribute": "generic.movement_speed",
+          "operation": "MULTiPLY_TOTAL",
+          "value": 0.1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "prodigiumreforged:gates/defender_tieri",
+          "rolls": 45,
+          "desc": "Coins rewards"
+        }
+      ],
+      "max_wave_time": 4300,
+      "setup_time": 300
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "item": "prodigium:defender_medal"
+      }
+    }
+  ],
+  "completion_xp": 1250,
+  "spawn_range": 9,
+  "failures": []
+}
