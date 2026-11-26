@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:obsidian"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "G": {
+      "tag": "aether:processed/gravitite"
+    },
+    "C": {
+      "item": "dungeonnowloading:mendstone"
+    }
+  },
+  "pattern": ["CBC", "G#G", "###"],
+  "result": {
+    "item": "minecraft:enchanting_table"
+  },
+  "show_notification": true
+}

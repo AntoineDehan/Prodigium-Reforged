@@ -163,12 +163,20 @@
 				}
 			}
 			id: "11C8F012CBB15B39"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "5D480E500E7924D8"
-				table_id: 7449522933339281626L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D480E500E7924D8"
+					table_id: 7449522933339281626L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B4D8D2E03FE25BA"
+					table_id: 9057004262298788782L
+					type: "loot"
+				}
+			]
 			tasks: [{
 				icon: "irons_spellbooks:alchemist_cauldron"
 				id: "47E990C188715ECC"

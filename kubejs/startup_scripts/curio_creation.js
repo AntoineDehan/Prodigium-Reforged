@@ -578,9 +578,32 @@ StartupEvents.registry("item", (event) => {
     )
     .maxStackSize(1)
     .tag("curios:accessory");
+
+  event
+    .create("prodigium_reforged:chaos_cage")
+    .attachCuriosCapability(
+      CuriosJSCapabilityBuilder.create()
+        .addAttribute("attributeslib:mining_speed", UUID, 0.33, "multiply_base")
+        .addAttribute(
+          "attributeslib:experience_gained",
+          UUID,
+          0.33,
+          "multiply_base"
+        )
+        .addAttribute(
+          "puffish_attributes:player.stamina",
+          UUID,
+          0.33,
+          "multiply_base"
+        )
+        .addAttribute("minecraft:generic.luck", UUID, 3, "addition")
+        .addAttribute("puffish_attributes:player.fortune", UUID, 1, "addition")
+    )
+    .maxStackSize(1)
+    .tag("curios:body");
 });
 
-// Modification
+/// Modification \\\
 ItemEvents.modification((event) => {
   event.modify("confluence:ranger_emblem", (item) => {
     item.attachCuriosCapability(

@@ -3136,6 +3136,16 @@
 			x: 17.0d
 			y: 3.0d
 		}
+		{
+			id: "72BFED3388FAEC22"
+			tasks: [{
+				id: "05BA79AD0F7390F0"
+				item: "dungeonnowloading:mending_table"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 1.0d
+		}
 	]
 	title: "Expert Mode"
 }

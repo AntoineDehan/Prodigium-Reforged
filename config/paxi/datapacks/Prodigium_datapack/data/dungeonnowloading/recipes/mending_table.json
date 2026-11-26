@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "cataclysm:witherite_ingot"
+    },
+    "i": {
+      "item": "simpleores:onyx_gem"
+    },
+    "m": {
+      "item": "dungeonnowloading:mendstone"
+    },
+    "o": {
+      "item": "disenchanting:disenchanter"
+    }
+  },
+  "pattern": ["mom", " b ", "iii"],
+  "result": {
+    "item": "dungeonnowloading:mending_table"
+  },
+  "show_notification": true
+}
