@@ -14,6 +14,12 @@
 	partyTrackingType = "VISIBLE"
 	#If TRUE: Renders party member heads/distance when you lose line of sight, regardless of distance.
 	showOccludedTracker = true
+	#Enables the Player Frame under specific conditions.
+	#  ON - Enables the player frame.
+	#  PARTY - Enables the player frame only when party is active.
+	#  OFF - Disables the player frame completely.
+	#Allowed Values: ON, PARTY, OFF
+	playerFrameRenderMode = "ON"
 
 ["-=COLORIZER=-"]
 	#If TRUE: Slightly tints player names to match their selected UUID color in the party UI.
@@ -34,4 +40,27 @@
 	#The Y offset from the bottom center of the screen for the Display Menu icon.
 	#Range: > -2147483648
 	menuButtonY = -15
+
+["-=EFFECT DURATION BAR=-"]
+	#Top-left X coordinate of the duration bar (out of 24 texture units).
+	#Range: 0 ~ 24
+	barStartX = 3
+	#Top-left Y coordinate of the duration bar (out of 24 texture units).
+	#Range: 0 ~ 24
+	barStartY = 21
+	#Bottom-right X coordinate of the duration bar (out of 24 texture units).
+	#Range: 0 ~ 24
+	barEndX = 21
+	#Bottom-right Y coordinate of the duration bar (out of 24 texture units).
+	#Range: 0 ~ 24
+	barEndY = 22
+	#Fill/drain direction of the duration bar as time elapses:
+	#  LEFT_TO_RIGHT - Depletes towards the left (or fills left-to-right)
+	#  RIGHT_TO_LEFT - Depletes towards the right
+	#  TOP_TO_BOTTOM - Depletes towards the top
+	#  BOTTOM_TO_TOP - Depletes towards the bottom
+	#Allowed Values: LEFT_TO_RIGHT, RIGHT_TO_LEFT, TOP_TO_BOTTOM, BOTTOM_TO_TOP
+	fillDirection = "LEFT_TO_RIGHT"
+	#If TRUE: Uses the MobEffect's potion color. If FALSE: Uses the beneficial/detrimental layout colors.
+	usePotionColor = true
 

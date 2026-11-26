@@ -24,8 +24,6 @@
 	resolveLightning = true
 	#If TRUE: TNT/Respawn Anchors track to the igniter.
 	resolveIndirectDamage = true
-	#[Mod Compat] If TRUE: Iron's Spells summons track to caster.
-	resolveIronsSummons = true
 
 ["-=VICINITY MECHANICS=-"]
 	#Determines the set range of the 'Vicinity' distance type.
