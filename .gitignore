@@ -127,3 +127,7 @@ streamsreflowing-stall-*.txt
 *.bak
 *.backup1
 config/spawnbalanceutility/StructMobWeight.rpt
+
+# Design docs, references, Discord exports (local only)
+docs/
+.playwright-mcp/
