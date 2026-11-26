@@ -1,0 +1,55 @@
+
+#Tweaks applied to the Brain of Confusion accessory from Terra Curio (Confluence)
+[brain_of_confusion]
+	#Enable the tweak. If false, the original Terra Curio behaviour is kept.
+	enabled = true
+	#Chance (0.0 - 1.0) to confuse nearby enemies when the wearer gets hurt.
+	#Range: 0.0 ~ 1.0
+	chance = 0.2
+	#Maximum duration of the Confused effect, in ticks (20 ticks = 1 second).
+	#Range: 1 ~ 72000
+	maxDurationTicks = 40
+	#Cooldown between two procs for the same wearer, in ticks (20 ticks = 1 second).
+	#Range: 0 ~ 72000
+	cooldownTicks = 100
+
+#Tweaks applied to the bees spawned by the Terra Curio (Confluence) honey accessories
+#(Honey Comb, Bee Cloak, Stinger/Sweetheart Necklace, Honey/Amber Horseshoe Balloon, Hive Pack)
+[bees]
+	#Enable the tweak. If false, the original Terra Curio behaviour is kept.
+	enabled = true
+	#Bee damage multiplier.
+	#Range: 0.0 ~ 10.0
+	damageMultiplier = 0.5
+	#Bee speed multiplier (scales its homing acceleration, which is its only source of speed).
+	#Range: 0.0 ~ 10.0
+	speedMultiplier = 0.7
+	#Minimum ticks between two hits of the same bee (20 ticks = 1 second).
+	#A bee alone is otherwise limited by the target's invulnerability frames (about 10 ticks).
+	#Range: 0 ~ 1200
+	hitCooldownTicks = 13
+	#Bees only hurt monsters (originally they hurt any entity they touch except their owner).
+	onlyHitEnemies = true
+
+#Fix for the Nether Gauntlet laser from Bosses of Mass Destruction
+#(the original laser permanently inflates the boss attack damage when it has attribute modifiers)
+[nether_gauntlet]
+	#Enable the fix. If false, the original Bosses of Mass Destruction behaviour is kept.
+	enabled = true
+	#Laser damage per hit, as a fraction of the Gauntlet's attack damage (BOMD uses 0.75).
+	#Range: 0.0 ~ 10.0
+	laserDamageMultiplier = 0.75
+
+#Remove the immunity of some modded bosses to arrows and tridents (the projectile bounces off)
+[projectile_immunity]
+	#Remove Frostmaw's (Mowzie's Mobs) immunity to arrows and tridents.
+	removeFrostmaw = true
+	#Remove The Harbinger's (Cataclysm) immunity to arrows and tridents in its second phase (below 50% health).
+	#Its long range immunity is configured in cataclysm.toml ("The Harbinger's prevent attacks from far away Range").
+	removeHarbinger = true
+	#Remove the Aerwhale King's (Lost Content) immunity to projectiles.
+	#Projectiles then follow its melee rules: 30% damage capped at 5 per hit, full damage capped at 18 while stunned.
+	removeAerwhaleKing = true
+	#Only let projectiles hit the Aerwhale King while it is stunned after a charge (3 seconds).
+	aerwhaleKingOnlyWhenStunned = false
+

@@ -11,7 +11,7 @@
 	#Use custom boss health bar textures, if the boss has them.
 	custom_boss_bar = true
 	#Use custom player animations.
-	custom_player_anims = true
+	custom_player_anims = false
 	#Play Umvuthana Crane heal sounds. Turn this off if you are experiencing crashes when Cranes appear during Umvuthi's boss battle.
 	crane_heal_sounds = true
 	#Set to true to hide your own 3rd-person player animations while you are in 1st-person view mode. This is useful with mods that render the 3rd-person model in 1st-person, as some of the Mowzie's Mobs 3rd-person animations can block the camera.
