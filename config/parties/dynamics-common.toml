@@ -7,11 +7,9 @@
 	#If -1, Leadership is never automatically transferred.
 	#If 0, Leadership is instantly transferred.
 	#If 1-24, it takes this many real-life hours before leadership is automatically transferred.
+	#Leadership only passes to a party member who is online. If no one is available it transfers it to the next person that goes online.
 	#Range: -1 ~ 24
 	leaderTransferCooldown = 1
-	#If TRUE: Party members can damage each other. If FALSE: Damage is canceled.
-	friendlyFire = false
-	#Determines if the range that experience sharing should occur.
 	#Determines the range that experience sharing should occur.
 	#GLOBAL        - Shares between all online members.
 	#WORLD         - Shares between players in the same dimension.
@@ -19,4 +17,19 @@
 	#VICINITY      - Shares between players in the same vicinity.
 	#NOTE: Vicinity range can be configured in Core settings.
 	xpShareRange = "vicinity"
+	#If TRUE: Party leaders can toggle friendly fire for their party with /party friendlyfire.
+	#If FALSE: Friendly fire cannot be enabled and damage between allies is cancelled.
+	allowFriendlyFire = true
+	#If TRUE: Friendly fire is always on. Allies can damage each other and parties cannot toggle it.
+	#Overrides allowFriendlyFire.
+	forceFriendlyFire = false
+
+["-=PINGS=-"]
+	#If TRUE: The server also applies a distance cap and sender sanity checks (alive, not spectating) to party pings.
+	#If FALSE: Pings are only checked for valid ids and the relay cooldown before being relayed to the party.
+	enablePingGuard = false
+	#Minimum time in milliseconds between two pings from the same player. Always applied.
+	#The server's value is synced to clients on login and /reload, so local pings follow the same cooldown.
+	#Range: 0 ~ 10000
+	pingRelayCooldownMs = 250
 

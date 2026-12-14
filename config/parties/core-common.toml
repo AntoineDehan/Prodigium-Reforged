@@ -26,7 +26,7 @@
 	resolveIndirectDamage = true
 
 ["-=VICINITY MECHANICS=-"]
-	#Determines the set range of the 'Vicinity' distance type.
+	#Range in blocks of the 'Vicinity' distance type (e.g. XP sharing set to VICINITY).
 	#Range: 1 ~ 128
 	vicinityRange = 32
 

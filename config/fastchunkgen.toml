@@ -1,6 +1,8 @@
 version = 3
 # (Default: 13) Worker threads used for chunk generation and IO.
 globalExecutorParallelism = "default"
+# (Default: 32) Highest view/render distance allowed (vanilla caps at 32, max 125). Higher values need more memory.
+maxViewDistance = "default"
 
 [fixes]
 	# (Default: true) Remove the log4j2 shutdown hook so shutdown logs survive, and force exit if a dedicated server hangs.
@@ -11,15 +13,17 @@ globalExecutorParallelism = "default"
 	generalThreadingIssues = "default"
 	# (Default: true) Fix thread-safety issues in vanilla world generation. Required by threadedWorldGen.
 	worldGenThreadingIssues = "default"
-	# (Default: false) Crash instead of warn when something uses the world random off-thread. For debugging.
+	# (Default: false) Crash instead of warn. Mainly for debugging.
 	enforceSafeWorldRandomAccess = "default"
 	# (Default: true) Fix vanilla world generation bugs.
 	vanillaWorldGenBugs = "default"
+	# (Default: true) If a thread fails inside a DataFixerUpper type rewrite, release the threads waiting on it with the same error instead of leaving them blocked forever.
+	releaseFailedDataFixerRewrites = "default"
 
 [generalOptimizations]
 	# (Default: true) Reduce allocations in hot paths.
 	reduceAllocations = "default"
-	# (Default: true) Apply our world generation allocation patches ahead of ModernFix's equivalent ones. Disable to let ModernFix win instead.
+	# (Default: true) Apply world generation allocation patches ahead of ModernFix.
 	overrideModernFixWorldGenAllocations = "default"
 	# (Default: true) Serve off-thread chunk requests without blocking the server thread.
 	optimizeAsyncChunkRequest = "default"
@@ -29,6 +33,8 @@ globalExecutorParallelism = "default"
 	optimizeScheduling = "default"
 	# (Default: 100000) Nanoseconds between chunk tasks run inside the tick loop. -1 disables.
 	midTickChunkTasksInterval = "default"
+	# (Default: -1) Chunks a player may have loading at once while exploring. Vanilla allows 4, each freed only when its chunk is fully ready. -1 matches the worker thread count (never below 4!!).
+	playerTicketSlots = "default"
 
 	[generalOptimizations.autoSave]
 		# (Default: ENHANCED) VANILLA, ENHANCED (save during idle time) or PERIODIC (every 6000 ticks). Keep the quotes.
@@ -53,14 +59,18 @@ globalExecutorParallelism = "default"
 	replaceImpl = "default"
 	# (Default: true) Load and unload chunks off the server thread.
 	async = "default"
-	# (Default: false) Regenerate chunks that fail to load. Destroys their contents.
+	# (Default: true) Regenerate chunks that fail to load. Genuienly regenerates them. Whatever was inside it is gone.
 	recoverFromErrors = "default"
-	# (Default: true) Fire Forge ChunkDataEvent.Save on async saves. Off means mods lose per-chunk data.
+	# (Default: true) Fire Forge ChunkDataEvent.Save on async saves. Turning off may cause some data-loss.
 	fireForgeChunkDataEvents = "default"
-	# (Default: true) Fire Forge chunk data events and deserialize chunk capabilities on the server thread. Off is unsafe for most mods.
+	# (Default: true) Fire Forge chunk data events and deserialize chunk capabilities on the server thread. Crash and data-loss risk on some mods.
 	forgeChunkDataEventsOnMainThread = "default"
-	# (Default: true) Snapshot block entity NBT on the server thread when a chunk save starts. Disabling serializes them on IO workers instead, which is faster but races modded block entities and Forge capabilities.
+	# (Default: true) Snapshot block entity NBT on the server thread when a chunk save starts. Disabling it WILL improve performance but will also cause many possible problems in modded environments.
 	serializeBlockEntitiesOnMainThread = "default"
+	# (Default: true) Check that the oversized chunk file exists before deleting it after each chunk save. Avoids an internal exception per save on Windows.
+	skipMissingExternalChunkDelete = "default"
+	# (Default: true) Write chunk section block palettes straight to NBT instead of through codecs. Same output.
+	directBlockStateEncoding = "default"
 
 [vanillaWorldGenOptimizations]
 	# (Default: true) Cheaper random instances during world generation.
@@ -71,10 +81,42 @@ globalExecutorParallelism = "default"
 	optimizeAquifer = "default"
 	# (Default: true) Cache End biome lookups.
 	useEndBiomeCache = "default"
-	# (Default: true) Cache the hashCode of density function and spline records. They are immutable, so the value never changes.
+	# (Default: true) Cache the hashCode of density function and spline records. Their value never changes anyways!
 	cacheDensityFunctionHashes = "default"
-	# (Default: true) Skip the NoiseChunk wrapper map for density functions it would hand straight back. Only marker nodes own a cache that has to be shared.
+	# (Default: true) Skip the NoiseChunk wrapper map for density functions.
 	skipRedundantDensityFunctionWrapping = "default"
+	# (Default: true) Compute noise that neighbouring chunks both need once instead of in each chunk.
+	shareNoiseBetweenChunks = "default"
+	# (Default: true) Cache unchanged density function nodes during chunk mapping instead of rebuilding them, and eliminate redundant calculations
+	identityPreservingDensityFunctionMapAll = "default"
+	# (Default: true) Skip post-processing fluid ticks and shape updates that provably change nothing.
+	skipNoOpPostProcessing = "default"
+	# (Default: true) Remember what height-independent flat caches answer for columns outside their chunk, and share it between neighbouring chunks. Checked against the original now and then, and switched off for good if it ever differs.
+	memoizeFlatCacheColumns = "default"
+	# (Default: true) Skip the block write after a post-processing shape update that changed nothing.
+	skipRedundantPostProcessSetBlock = "default"
+	# (Default: true) A weighted jigsaw element that already failed to place fails again: skip the retry and only repeat its random number draws. Same structures. Stands down next to Structure Layout Optimizer, which already skips repeats.
+	rewindRepeatedJigsawElements = "default"
+	# (Default: true) Skip surface rules whose only guard is a fixed height range (bedrock, deepslate, roofs) instead of testing them at every block. Checked against the full rule list now and then, and switched off for good if it ever differs.
+	foldSurfaceRules = "default"
+	# (Default: true) Write the stone, water and lava of new chunks straight into the chunk section instead of one block at a time. Same blocks.
+	writeNoiseDirectly = "default"
+	# (Default: true) Below the surface, where the surface rules only depend on height (deepslate, bedrock), apply them directly instead of tracking stone depth block by block. Checked against the full rules now and then, and switched off for good if it ever differs.
+	skipDeepSurfaceRules = "default"
+	# (Default: true) Faster biome parameter lookup with the same results.
+	flatClimateSearch = "default"
+	# (Default: true) Sample height-independent climate noise once per biome column.
+	columnClimateCache = "default"
+	# (Default: true) Sample the height-independent parts of the terrain noise once per block column instead of once per block.
+	columnDensityCache = "default"
+	# (Default: true) Build the surface rule tree once per worker and some less GC churns.
+	reuseSurfaceRules = "default"
+	# (Default: true) Hold the terrain noise interpolation arrays only while a chunk's terrain is being filled instead of for as long as the unfinished chunk exists.
+	releaseInterpolationSlices = "default"
+	# (Default: true) Drop a chunk's terrain noise state once its caves are carved instead of keeping it until the chunk is finished. Nothing reads it after that step, and it is rebuilt if anything asks again.
+	releaseNoiseChunkAfterCarving = "default"
+	# (Default: true) Drop a chunk's cave carving masks once its features are placed instead of keeping them until the chunk is finished. Features are the last step that reads them, and an unfinished chunk keeps two of them, 24 KB, for as long as it waits at the edge of the loaded area.
+	releaseCarvingMasksAfterFeatures = "default"
 
 [threadedLighting]
 	# (Default: true) Run light updates on a dedicated thread.
@@ -83,12 +125,12 @@ globalExecutorParallelism = "default"
 [threadedWorldGen]
 	# (Default: true) Generate chunks on multiple threads.
 	enabled = "default"
-	# (Default: true) Generate features (trees, ores, structures) in parallel.
+	# (Default: true) Generate features (trees, ores, structures) in parallel. Will improve performance significantly.
 	allowThreadedFeatures = "default"
-	# (Default: true) Lock fewer neighbouring chunks per generation step. More parallelism.
+	# (Default: true) Lock fewer neighbouring chunks per generation step. More parallelism = more performance.
 	reduceLockRadius = "default"
 	# (Default: true) Schedule generation tasks off the server thread.
 	asyncScheduling = "default"
-	# (Default: true) Abort an in-progress generation step when the chunk is no longer requested. Set to false if a pregenerator reports skipped chunks.
+	# (Default: true) Abort an in-progress generation step when the chunk is no longer requested. Disable this if it causes any issue with pre-gen mods!
 	allowGenerationCancellation = "default"
 

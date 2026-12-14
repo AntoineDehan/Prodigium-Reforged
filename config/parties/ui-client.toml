@@ -3,9 +3,8 @@
 	#If TRUE: Only the first element's tooltip is rendered. If FALSE: Renders tooltips of all elements the mouse is hovering over.
 	topMostTooltip = false
 	#If TRUE: Renders the local player in the party list as well. If FALSE: Skips the local player in the party list.
+	#Requires a game restart.
 	renderLocalInParty = false
-	#If TRUE: Renders the pointer arrow texture that appears on screen pointing to nearby party members.
-	renderScreenArrow = true
 	#Determines how the world-space player tracker elements are rendered behind obstructions/walls.
 	#  VANILLA - Standard behavior: tracker dims/becomes translucent when occluded by blocks.
 	#  SHIFT   - Translucent behind blocks by default, but holding Shift forces full opacity and brightness (no culling).
@@ -63,4 +62,30 @@
 	fillDirection = "LEFT_TO_RIGHT"
 	#If TRUE: Uses the MobEffect's potion color. If FALSE: Uses the beneficial/detrimental layout colors.
 	usePotionColor = true
+
+["-=NOTIFICATIONS=-"]
+	#If TRUE: Party notifications (invites, kicks, leader and friendly fire changes) appear as achievement toasts. If FALSE: They appear as text above the hotbar.
+	enablePartyToasts = true
+
+["-=AUDIO=-"]
+	#If TRUE: The /party help screen plays no music and leaves the game's music and jukeboxes alone. Toggled by the mute button on that screen.
+	muteTutorialMusic = false
+
+["-=PING/WAYPOINT/ICON RENDER SYSTEM=-"]
+	#If TRUE: Renders the pointer arrow texture that appears on screen pointing to nearby party members.
+	renderScreenArrow = true
+	#Base scale multiplier for off-screen edge tracker icons, arrows, and distance text.
+	#Range: 0.25 ~ 4.0
+	screenTrackerScale = 1.0
+	#Maximum number of simultaneous active world waypoints allowed per player before the oldest is recycled.
+	#Range: 1 ~ 16
+	maxPingsPerPlayer = 3
+	#How long an active world waypoint remains visible before expiring, in milliseconds.
+	#Range: 1000 ~ 120000
+	waypointDurationMs = 12000
+	#If true, automatically pops open the details chat bubble above a newly placed waypoint.
+	showBubbleOnPing = true
+	#Pings from party members further than this many blocks from you are ignored.
+	#Range: 16.0 ~ 4096.0
+	pingReceiveRange = 384.0
 
