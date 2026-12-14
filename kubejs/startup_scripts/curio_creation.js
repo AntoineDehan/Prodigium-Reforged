@@ -579,6 +579,7 @@ StartupEvents.registry("item", (event) => {
     .maxStackSize(1)
     .tag("curios:accessory");
 
+  // Chaos Cage
   event
     .create("prodigium_reforged:chaos_cage")
     .attachCuriosCapability(
@@ -601,6 +602,20 @@ StartupEvents.registry("item", (event) => {
     )
     .maxStackSize(1)
     .tag("curios:body");
+
+  // Labyrinth Key's Necklace
+  event
+    .create("prodigium_reforged:labyrinth_key_necklace")
+    .attachCuriosCapability(
+      CuriosJSCapabilityBuilder.create().addAttribute(
+        "minecraft:generic.max_health",
+        UUID,
+        2,
+        "addition"
+      )
+    )
+    .maxStackSize(1)
+    .tag("curios:necklace");
 });
 
 /// Modification \\\

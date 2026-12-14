@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["ABA", "BCB", "ABA"],
+  "key": {
+    "A": {
+      "item": "bosses_of_mass_destruction:soul_star"
+    },
+    "B": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "C": {
+      "item": "knightlib:great_essence"
+    }
+  },
+  "result": {
+    "item": "kubejs:monster_spirit",
+    "count": 2
+  }
+}

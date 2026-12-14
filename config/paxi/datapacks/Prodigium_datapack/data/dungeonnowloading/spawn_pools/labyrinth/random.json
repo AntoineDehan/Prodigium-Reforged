@@ -59,6 +59,23 @@
       "weight": 5,
       "node": "dungeonnowloading:labyrinth/jockey/skeleton_cave_spider"
     },
+    { "weight": 15, "node": "dungeonnowloading:labyrinth/terraria/anger_bones" },
+    { "weight": 12, "node": "dungeonnowloading:labyrinth/terraria/short_bones" },
+    { "weight": 12, "node": "dungeonnowloading:labyrinth/terraria/dark_caster" },
+    { "weight": 12, "node": "dungeonnowloading:labyrinth/terraria/cursed_skull" },
+    { "weight": 12, "node": "dungeonnowloading:labyrinth/terraria/dungeon_slime" },
+    {
+      "weight": 10,
+      "node": "dungeonnowloading:labyrinth/terraria/big_anger_bones"
+    },
+    {
+      "weight": 10,
+      "node": "dungeonnowloading:labyrinth/terraria/big_helmet_anger_bones"
+    },
+    {
+      "weight": 10,
+      "node": "dungeonnowloading:labyrinth/terraria/big_muscle_anger_bones"
+    },
     { "weight": 10, "node": "dungeonnowloading:labyrinth/rare/dreadknight" },
     { "weight": 10, "node": "dungeonnowloading:labyrinth/rare/corpse_eater" }
   ]

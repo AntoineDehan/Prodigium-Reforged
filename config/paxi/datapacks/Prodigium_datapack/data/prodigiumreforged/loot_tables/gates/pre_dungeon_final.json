@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 9,
+          "name": "kubejs:labyrinth_key_fragment"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 8,
+          "name": "numismatic-overhaul:gold_coin"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "majruszsdifficulty:golden_bandage"
+        }
+      ]
+    }
+  ]
+}

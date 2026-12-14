@@ -4,6 +4,10 @@ ItemEvents.tooltip((event) => {
     Text.gold("Being hit has a chance to bleed the attacker"),
   ]);
 
+  event.add("prodigium_reforged:labyrinth_key_necklace", [
+    Text.darkRed("Protects you from the Labyrinth's Curse"),
+  ]);
+
   event.add("prodigium_reforged:meat_shield", [
     Text.gold("Being hit has a chance to bleed the attacker"),
   ]);
@@ -30,7 +34,7 @@ ItemEvents.tooltip((event) => {
 
   event.add("prodigium_reforged:ashlords_roar", [
     Text.gold(
-      "When hit, force nearby hostile mobs to target you. 45sec Cooldown",
+      "When hit, force nearby hostile mobs to target you. 45sec Cooldown"
     ),
   ]);
 
@@ -44,7 +48,7 @@ ItemEvents.tooltip((event) => {
 
   event.add("prodigium_reforged:frosted_amulet", [
     Text.gold(
-      "When hit, gain Frost Resistance and your next spells inflict Chill on enemies",
+      "When hit, gain Frost Resistance and your next spells inflict Chill on enemies"
     ),
   ]);
 
@@ -99,24 +103,29 @@ ItemEvents.tooltip((event) => {
 
   event.add("prodigium_reforged:forgotten_cross_necklace", [
     Text.gold(
-      "Healing an ally grants them Holy Defense. Extended invulnerability after being hit",
+      "Healing an ally grants them Holy Defense. Extended invulnerability after being hit"
     ),
   ]);
 
   event.add("prodigium_reforged:turn_undead", [
     Text.gold(
-      "You and nearby allies gain Protective Energy. Nearby undead attackers can be Confused",
+      "You and nearby allies gain Protective Energy. Nearby undead attackers can be Confused"
     ),
   ]);
 
   //Misc
   event.add("prodigium_reforged:compass_of_time", [
     Text.darkAqua(
-      "Right click while in a Boss structure to check it's respawning status",
+      "Right click while in a Boss structure to check it's respawning status"
     ),
   ]);
+
   event.add("prodigium_reforged:wroughtnaut_plate", [
     Text.gold("Can be used to reforge any item"),
+  ]);
+
+  event.add("bosses_of_mass_destruction:soul_star", [
+    Text.gray("Dropped by Undead mobs"),
   ]);
 
   // Staves
@@ -125,12 +134,10 @@ ItemEvents.tooltip((event) => {
   ]);
   event.add("kubejs:spawner_staff", [
     Text.gray(
-      "High chance of summoning a Whimper if casting a spell while wielding this staff",
+      "High chance of summoning a Whimper if casting a spell while wielding this staff"
     ),
   ]);
-  event.add("kubejs:honey_staff", [
-    Text.aqua("Hits apply Sticky to enemies"),
-  ]);
+  event.add("kubejs:honey_staff", [Text.aqua("Hits apply Sticky to enemies")]);
 
   //
   event.add(
@@ -139,7 +146,7 @@ ItemEvents.tooltip((event) => {
       "numismatic-overhaul:silver_coin",
       "numismatic-overhaul:gold_coin",
     ],
-    [Text.gray("Right Click while in Main Hand to add it in your purse!")],
+    [Text.gray("Right Click while in Main Hand to add it in your purse!")]
   );
 
   event.add(
@@ -161,7 +168,7 @@ ItemEvents.tooltip((event) => {
       "endrem:exotic_eye",
       "endrem:cryptic_eye",
     ],
-    [Text.gray("Used to open the Ender Portal")],
+    [Text.gray("Used to open the Ender Portal")]
   );
 
   event.add(
@@ -176,7 +183,7 @@ ItemEvents.tooltip((event) => {
       "companions:book_black_hole",
       "companions:book_naginita",
     ],
-    [Text.gray("Only usable by pets!")],
+    [Text.gray("Only usable by pets!")]
   );
 
   event.add("kybejs:ancient_cobalt_bow", [Text.gold("Infinite Arrows")]);
@@ -193,7 +200,7 @@ ItemEvents.tooltip((event) => {
   ]);
   event.add("kubejs:void_petal", [
     Text.gold(
-      "Grants absorption on hit and has a chance to afflict Thorned. +1 bonus arrow",
+      "Grants absorption on hit and has a chance to afflict Thorned. +1 bonus arrow"
     ),
   ]);
 });

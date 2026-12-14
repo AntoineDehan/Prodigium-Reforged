@@ -37,7 +37,7 @@
       "rewards": [
         {
           "type": "gateways:loot_table",
-          "loot_table": "prodigiumreforged:gates/defender_tieri",
+          "loot_table": "prodigiumreforged:gates/pre_dungeon",
           "rolls": 10,
           "desc": "Coins rewards"
         }
@@ -114,8 +114,8 @@
       "rewards": [
         {
           "type": "gateways:loot_table",
-          "loot_table": "prodigiumreforged:gates/defender_tieri",
-          "rolls": 30,
+          "loot_table": "prodigiumreforged:gates/pre_dungeon",
+          "rolls": 20,
           "desc": "Coins rewards"
         }
       ],
@@ -197,8 +197,8 @@
       "rewards": [
         {
           "type": "gateways:loot_table",
-          "loot_table": "prodigiumreforged:gates/defender_tieri",
-          "rolls": 40,
+          "loot_table": "prodigiumreforged:gates/pre_dungeon",
+          "rolls": 30,
           "desc": "Coins rewards"
         }
       ],
@@ -253,8 +253,8 @@
       "rewards": [
         {
           "type": "gateways:loot_table",
-          "loot_table": "prodigiumreforged:gates/defender_tieri",
-          "rolls": 45,
+          "loot_table": "prodigiumreforged:gates/pre_dungeon",
+          "rolls": 40,
           "desc": "Coins rewards"
         }
       ],
@@ -264,10 +264,10 @@
   ],
   "rewards": [
     {
-      "type": "gateways:stack",
-      "stack": {
-        "item": "prodigium:defender_medal"
-      }
+      "type": "gateways:loot_table",
+      "loot_table": "prodigiumreforged:gates/pre_dungeon_final",
+      "rolls": 6,
+      "desc": "Coins rewards"
     }
   ],
   "completion_xp": 1250,

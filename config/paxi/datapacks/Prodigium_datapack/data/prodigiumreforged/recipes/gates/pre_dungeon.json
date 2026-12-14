@@ -1,0 +1,23 @@
+{
+  "type": "gateways:gate_recipe",
+  "group": "gateways",
+  "pattern": ["CGB", " A "],
+  "key": {
+    "A": {
+      "item": "prodigium:palladium_ingot"
+    },
+    "B": {
+      "item": "simpleores:mythril_ingot"
+    },
+    "C": {
+      "item": "simpleores:adamantium_ingot"
+    },
+    "G": {
+      "item": "kubejs:gate_spirit"
+    }
+  },
+  "result": {
+    "item": "gateways:gate_pearl"
+  },
+  "gateway": "gateways:pre_dungeon"
+}

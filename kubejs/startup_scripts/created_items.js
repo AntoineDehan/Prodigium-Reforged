@@ -76,6 +76,10 @@ StartupEvents.registry("item", (event) => {
 
   event.create("wither_skull_fragment");
   event.create("heptacle_fragment");
+  event.create("gate_spirit");
+  event.create("monster_spirit");
+
+  event.create("labyrinth_key_fragment");
 
   // Ranged Leather patches
   event
@@ -131,7 +135,7 @@ StartupEvents.registry("item", (event) => {
       let z = Math.floor(entity.z) + 8;
 
       entity.server.runCommandSilent(
-        `summon terra_entity:king_slime ${x} ${y} ${z}`,
+        `summon terra_entity:king_slime ${x} ${y} ${z}`
       );
 
       itemstack.shrink(1);
@@ -153,7 +157,7 @@ StartupEvents.registry("item", (event) => {
       let z = Math.floor(entity.z) + 8;
 
       entity.server.runCommandSilent(
-        `summon terra_entity:eye_of_cthulhu ${x} ${y} ${z}`,
+        `summon terra_entity:eye_of_cthulhu ${x} ${y} ${z}`
       );
 
       itemstack.shrink(1);
@@ -175,7 +179,7 @@ StartupEvents.registry("item", (event) => {
       let z = Math.floor(entity.z) + 8;
 
       entity.server.runCommandSilent(
-        `summon terra_entity:eater_of_worlds ${x} ${y} ${z}`,
+        `summon terra_entity:eater_of_worlds ${x} ${y} ${z}`
       );
 
       itemstack.shrink(1);
@@ -197,7 +201,7 @@ StartupEvents.registry("item", (event) => {
       let z = Math.floor(entity.z) + 8;
 
       entity.server.runCommandSilent(
-        `summon terra_entity:brain_of_cthulhu ${x} ${y} ${z}`,
+        `summon terra_entity:brain_of_cthulhu ${x} ${y} ${z}`
       );
 
       itemstack.shrink(1);
@@ -219,7 +223,7 @@ StartupEvents.registry("item", (event) => {
       let z = Math.floor(entity.z) + 8;
 
       entity.server.runCommandSilent(
-        `summon terra_entity:queen_bee ${x} ${y} ${z}`,
+        `summon terra_entity:queen_bee ${x} ${y} ${z}`
       );
 
       itemstack.shrink(1);

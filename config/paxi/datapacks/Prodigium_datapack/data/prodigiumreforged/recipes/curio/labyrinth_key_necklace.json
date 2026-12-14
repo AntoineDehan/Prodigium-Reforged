@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["SSS", "FAF", " F "],
+  "key": {
+    "F": {
+      "item": "kubejs:labyrinth_key_fragment"
+    },
+    "S": {
+      "item": "minecraft:string"
+    },
+    "A": {
+      "item": "simpleores:adamantium_block"
+    }
+  },
+  "result": {
+    "item": "prodigium_reforged:labyrinth_key_necklace"
+  }
+}

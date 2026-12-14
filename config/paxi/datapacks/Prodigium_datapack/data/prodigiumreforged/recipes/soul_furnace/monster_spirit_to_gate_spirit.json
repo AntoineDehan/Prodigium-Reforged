@@ -1,0 +1,10 @@
+{
+  "type": "companions:soul_furnace",
+  "input": {
+    "item": "kubejs:monster_spirit"
+  },
+  "required_charges": 4,
+  "process_time": 400,
+  "result_item": "kubejs:gate_spirit",
+  "result_count": 1
+}

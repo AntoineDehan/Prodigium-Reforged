@@ -2060,7 +2060,7 @@
 		}
 		{
 			dependencies: ["6D61611F129254CB"]
-			description: ["Enter the &2Labyrinth&r structure, to be able to enter you will need to defeat &4THE GATE&r beforehand."]
+			description: ["Enter the &2Labyrinth&r structure, to be able to enter you will need to defeat the &3Dungeon Protectors&r gate beforehand."]
 			id: "2AA533E3047745A0"
 			rewards: [
 				{
@@ -2090,6 +2090,13 @@
 		}
 		{
 			dependencies: ["53EAB8D1FE264583"]
+			icon: {
+				Count: 1
+				id: "gateways:gate_pearl"
+				tag: {
+					gateway: "gateways:pre_dungeon"
+				}
+			}
 			id: "6D61611F129254CB"
 			rewards: [
 				{
@@ -2107,11 +2114,27 @@
 			]
 			shape: "octagon"
 			size: 2.0d
-			tasks: [{
-				id: "7D1CE50E2944FD79"
-				title: "NEED A CUSTOM GATE TO BE DONE TO UNLOCK DUNGEON"
-				type: "custom"
-			}]
+			tasks: [
+				{
+					id: "2260881F924BFD4D"
+					item: {
+						Count: 1
+						id: "gateways:gate_pearl"
+						tag: {
+							gateway: "gateways:pre_dungeon"
+						}
+					}
+					title: "Craft the Dungeon Protectors Gate"
+					type: "item"
+				}
+				{
+					icon: "valhelsia_structures:dungeon_door"
+					id: "15B34FF2634B23D4"
+					title: "Complete the Dungeon Protectors Gate"
+					type: "custom"
+				}
+			]
+			title: "Defeat the &3Dungeon Protectors Gate&r"
 			x: 16.0d
 			y: -3.0d
 		}

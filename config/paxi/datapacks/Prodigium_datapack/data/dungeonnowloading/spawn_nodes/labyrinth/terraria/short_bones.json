@@ -1,0 +1,7 @@
+{
+  "entity": "terra_entity:short_bones",
+  "count": 1,
+  "chance": 1.0,
+  "spawn_effect": "poof",
+  "snbt": "{PersistenceRequired:1b}"
+}
